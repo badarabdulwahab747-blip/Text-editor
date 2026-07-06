@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WhatsApp Formatter</title>
+<link rel="stylesheet" href="style.css">
+<head>
+</head>
+<body>
+
+<div class="container">
+<h1>WhatsApp</h1>
+<p>Text Editor</p>
+<div class="toolbar">
+<button onclick="insertTag('b')"><b>B</b></button>
+<button onclick="insertTag('i')"><i>I</i></button>
+<button onclick="insertTag('s')"><s>S</s></button>
+<button onclick="insertTag('ul')">•</button>
+<button onclick="insertTag('ol')">1.</button>
+</div>
+<textarea id="msg" placeholder="Type your message..." onkeyup="previewText()"></textarea>
+
+<div class="preview">
+<h3>Preview</h3>
+<div id="preview"></div>
+</div>
+<button class="send" onclick="shareText()">
+ Share
+</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
